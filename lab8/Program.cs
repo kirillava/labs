@@ -1,0 +1,15 @@
+﻿Console.Write("Первая дата (ДД.ММ.ГГГГ): ");
+DateTime d1 = DateTime.Parse(Console.ReadLine());
+Console.Write("Вторая дата (ДД.ММ.ГГГГ): ");
+DateTime d2 = DateTime.Parse(Console.ReadLine());
+int days = Math.Abs((d2 - d1).Days);
+Console.WriteLine("Дней между датами: " + days);
+Console.Write("\nВремя выхода трамвая (ЧЧ:ММ): ");
+TimeSpan start = TimeSpan.Parse(Console.ReadLine());
+Console.Write("Время возврата в депо (ЧЧ:ММ): ");
+TimeSpan end = TimeSpan.Parse(Console.ReadLine());
+TimeSpan time = end >= start ? end - start : TimeSpan.FromHours(24) - start + end;
+int minutes = (int)time.TotalMinutes;
+int hours = minutes / 60;
+Console.WriteLine("Всего минут: " + minutes);
+Console.WriteLine("Целых часов: " + hours);

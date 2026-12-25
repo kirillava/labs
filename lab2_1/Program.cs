@@ -1,0 +1,1 @@
+﻿bool condition = (x > 80) || (y > 80) || (z > 80);

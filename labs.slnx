@@ -1,0 +1,14 @@
+<Solution>
+  <Project Path="lab1_3/lab1_3.csproj" />
+  <Project Path="lab2_1/lab2_1.csproj" />
+  <Project Path="lab2_2/lab2_2.csproj" />
+  <Project Path="lab2_3/lab2_3.csproj" />
+  <Project Path="lab3_3/lab3_3.csproj" />
+  <Project Path="lab5.1/lab5.1.csproj" />
+  <Project Path="lab5.2/lab5.2.csproj" />
+  <Project Path="lab6.1/lab6.1.csproj" />
+  <Project Path="lab6.2/lab6.2.csproj" />
+  <Project Path="lab7/lab7.csproj" />
+  <Project Path="lab8/lab8.csproj" />
+  <Project Path="labs/labs.csproj" />
+</Solution>
